@@ -1,0 +1,23 @@
+# Личные учебные материалы — не публикуются
+CLAUDE.md
+review.md
+audit_prompt.md
+.claude/
+
+# Пустой Java/Maven-каркас (не относится к SQL-практике)
+src/
+.mvn/
+pom.xml
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Build
+target/
+build/
+
+# OS
+.DS_Store
